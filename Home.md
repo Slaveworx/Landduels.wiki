@@ -12,6 +12,36 @@ If you want to contribute, Fork this! Any help will be appreciated!
 - Pygame
 - And others if needed.
 
+## What about the card types ?
+This is still in early phase but for now the structure is as follows:
+
+- Terrains:
+*This game will not need any type of terrains.
+
+###Creature Types:
+* Human (Common)
+* Animal (Common)
+* Magical Being (Rare)
+* Shadow Being (Very Rare)
+* Light Being (Epic)
+
+###Weapon and Armor Cards
+* Light and Heavy Weapons (Common, Rare)
+* Light and Heavy Armors (Common, Rare)
+* Magic Armors and Weapons (Epic)
+
+###Magic Cards
+* Enemy Effect
+* Player Effect
+* Misc Effect
+
+###Trap Cards
+* Player Effect
+* Enemy Effect
+
+###Action Cards
+*Still to be defined
+
 ## What will be the theme ?
 - The main focus will be the Magic/Fantasy theme, but the classes of creatures, terrains, magic cards and action cards are still not defined because this project is still in the brainstorming phase!
 

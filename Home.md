@@ -15,8 +15,8 @@ If you want to contribute, Fork this! Any help will be appreciated!
 ## What about the card types ?
 This is still in early phase but for now the structure is as follows:
 
-- Terrains:
-*This game will not need any type of terrains.
+###Terrains:
+* This game will not need any type of terrains.
 
 ###Creature Types:
 * Human (Common)

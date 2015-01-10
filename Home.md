@@ -46,8 +46,9 @@ This is still in early phase but for now the structure is as follows:
 - The main focus will be the Magic/Fantasy theme, but the classes of creatures, terrains, magic cards and action cards are still not defined because this project is still in the brainstorming phase!
 
 ## Can you show a card example of what will be used in game?
-Of course!! Here:
 ![example carda LAND: Duels](http://oi61.tinypic.com/ev2lxk.jpg)
+
+ <iframe src="http://google.com" width="200" height="200"></iframe> 
 
 
 
